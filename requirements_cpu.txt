@@ -1,0 +1,23 @@
+# CPU-compatible requirements for DeepSeek-OCR
+# Core dependencies
+transformers==4.46.3
+tokenizers==0.20.3
+PyMuPDF
+img2pdf
+einops
+easydict
+addict 
+Pillow
+numpy
+
+# CPU-specific PyTorch (no CUDA)
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+torchaudio==2.6.0+cpu
+
+# Additional CPU-friendly packages
+accelerate>=0.20.0
+optimum>=1.12.0
+
+# Note: vLLM is not CPU-compatible, so we'll use transformers backend only
+# For CPU inference, use the HuggingFace implementation in DeepSeek-OCR-hf/
